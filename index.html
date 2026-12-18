@@ -1,0 +1,132 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GEOVERSE</title>
+  <link rel="stylesheet" href="https://share.google/aimode/zAL2qbLzmQESBe6D0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="split-index.html">
+</head>
+<body> 
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#Formation">Rock Formation</a>
+      <a href="#Types">Types of Rocks</a>
+      <a class="cta" href="#rock">Crystallized Rocks</a>
+    </nav>
+
+    <div id="verse">
+      <h1>GEOVERSE</h1>
+      <p class="tagline">Each formation has a story to tell.</p>
+      <p id="open" aria-live="polite"></p>
+      <button id="book" onclick="alert('Different Types Of Rocks!')">
+        Rock Types
+      </button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card wide" id="story">
+      <h2>Crystallized Rocks</h2>
+      <p>Structural Mapping</p>
+      <p>Recording strikes and dips</p>
+      <img
+        src="downloaded.jpg"
+        alt="Taking Coordinates"
+        width="400"
+      >
+    </section>
+
+    <section class="card tall" id="Boundaries">
+      <h2>Mapping Geological Boundaries</h2>
+      <p><strong>Types of Geological Bedding lines.</strong></p>
+      <p>
+        Equipments that can be used<em>Compass-Clinometer</em>
+        <mark>GPS</mark><cite>Measuring Tape</cite>
+        <del>GIS</del><br><ins>QGIS</ins>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2 id="menu">Tools</h2>
+      <div class="menu-images">
+        <img
+          src="hammer.webp"
+          alt="Hammer"
+          height="120"
+        >
+        <img
+          src="compass.jpg"
+          alt="Compass-Clinometer"
+          height="120"
+        >
+        <img
+          src="safety tools.jpg"
+          alt="Safety Tools"
+          height="120"
+        >
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>Types of Lines</th><th>What They Are</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Bedding Lines</td><td>Boundaries between</td></tr>
+          <tr><td>Fault Lines <span class="tag fractures"></span></td><td>Fractures,moved relative each other</td></tr>
+          <tr><td>Joint Lines</td><td>Natural cracks</td></tr>
+          <tr><td>Geological Contact Lines <span class="tag">Boundaries seperating</span></td><td>Two Different rocks</td></tr>
+          <tr><td>Contour Lines <span class="tag">Elevation on map</span></td><td>Lines Connecting points</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Photographs and Field Sketches</h2>
+      <blockquote>“Lenght and extent of fractures, fault, contacts.”</blockquote>
+      <p>Observed fractures, faults and contacts</p>
+      <blockquote>“Rock Types And Mineral Composition”</blockquote>
+      <p>Location and GPS Coordinates.</p>
+    </section>
+
+    <section class="card">
+      <h2 id="hours">Land Mapping</h2>
+      <dl>
+        <dt>Monday to Friday</dt>
+        <dd>7:00</dd>
+        <dt>Saturday</dt>
+        <dd>8:00</dd>
+      </dl>
+      <p>
+        Online Courses
+        <a href="">
+          Social Media Page
+        </a>
+      </p>
+    </section>
+
+    <section class="card wide">
+      <h2 id="find">About Us</h2>
+      <iframe
+        src="https://www.newhorizonsnigeria.com.ng/about"
+        title="GEOVERSE"
+        loading="lazy"
+      ></iframe>
+    </section>
+
+  <script>
+    const hour = new Date().getHours();
+    document.getElementById('open').textContent =
+      hour >= 7 && hour < 17
+        ? 'You can now search!'
+        : 'Open to learn more!';
+    </script>
+    </main>
+  <footer>
+    <p>GEOVERSE</p>
+  </footer>
+  
+</body>
+</html>
